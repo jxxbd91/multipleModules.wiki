@@ -106,3 +106,4 @@ output: {
 > 完整版的代码仓库地址 [multipleModules](https://github.com/jxxbd91/multipleModules)
 
 > 最后贴一张最终打包完成的目录图
+![最终版图片](https://github.com/jxxbd91/multipleModules/blob/master/upload/dist%E6%9C%80%E7%BB%88%E7%89%88.png)
