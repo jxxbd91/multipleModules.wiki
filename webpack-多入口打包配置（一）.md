@@ -51,9 +51,9 @@ new webpack.optimize.CommonsChunkPlugin({
 >>> 如`[]`中注释，manifest是一个模块清单，如果在没有manifest的情况下，我们在业务代码中新引入了一个自定义模块（不是在node_modules中的模块），我们会发现打包的vendeor会发生变化，变化就是因为在vendor中需要指明webpack的模块清单及模块的引用关系。这样我们就无法保证vendor的纯洁性，所以这就是我们提取manifest的必要性。下面会有两张对比图片：
 
 >>> 有manifest
-![有manifest的vendor](/uploads/1c357a4503ab043bdebcd10d20f77d35/有manifest的vendor.png)
-无manifest
-![无manifest的vendor](/uploads/a67ef6e1879e7e805b4d935febbdb9d6/无manifest的vendor.png)
+>>> ![有manifest的vendor](https://github.com/jxxbd91/multipleModules/blob/master/upload/%E6%9C%89manifest%E7%9A%84vendor.png)
+>>> 无manifest
+>>> ![无manifest的vendor](https://github.com/jxxbd91/multipleModules/blob/master/upload/%E6%97%A0manifest%E7%9A%84vendor.png)
 
 >> 1.3 提取入口文件所引用的公共模块
 
